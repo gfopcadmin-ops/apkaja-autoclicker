@@ -1,0 +1,8 @@
+{
+  "name": "autoclicker",
+  "applicationId": "com.apkaja.autoclicker",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdk": 24,
+  "targetSdk": 35
+}
