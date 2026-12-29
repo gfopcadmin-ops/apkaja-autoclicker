@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Klik Otomatis</string>
+    <string name="accessibility_desc">Klik Otomatis memakai layanan aksesibilitas untuk mengirim ketukan (tap) pada titik yang kamu tandai di layar. Tidak membaca teks, tidak mengirim data, dan hanya aktif saat kamu menekan tombol mulai di panel melayang.</string>
+</resources>
